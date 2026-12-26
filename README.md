@@ -6,9 +6,11 @@ It was built for one recurring annoyance: a print job silently stalls because a 
 
 ## Install
 
-1. Download **NemaPapira-Setup.exe** from the [latest release](../../releases/latest).
+1. Download **[NemaPapira-Setup.exe](dist/NemaPapira-Setup.exe?raw=1)** (in the `dist` folder).
 2. Run it. It installs just for you — no administrator rights needed.
 3. Windows may warn that the publisher is unknown (the app isn't code-signed yet): click **More info → Run anyway**.
+
+Direct download: <https://github.com/DinoDubroja/nema-papira/raw/main/dist/NemaPapira-Setup.exe>
 
 A small printer icon appears next to the clock. Right-click it for everything.
 

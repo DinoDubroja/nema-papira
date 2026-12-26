@@ -12,3 +12,8 @@ Thumbs.db
 *.user
 obj/
 bin/
+
+# but DO ship the built installer for direct download
+!dist/
+!dist/NemaPapira-Setup.exe
+!dist/*.sha256
