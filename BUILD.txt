@@ -1,0 +1,26 @@
+NEMA PAPIRA - how this is built
+
+You do not need any of this to use the app - just run NemaPapira-Setup.exe.
+This is here so the app stays yours and anyone can rebuild it.
+
+FILES
+  src\            all the C# source code
+  src\NLayer\     the MP3 decoder (MIT licence, by Mark Heath, Andrew Ward and contributors)
+  installer\      the icon and the NSIS installer script (setup.nsi)
+  build.cmd       builds NemaPapira.exe with the compiler already in Windows
+
+TO BUILD THE APP (no tools to install - uses Windows' own .NET compiler)
+  Double-click build.cmd. It writes NemaPapira.exe.
+
+TO BUILD THE INSTALLER (optional)
+  Install NSIS (https://nsis.sourceforge.io). Copy NemaPapira.exe and
+  src\default.mp3 into the installer\ folder, then run:
+      makensis installer\setup.nsi
+  That writes NemaPapira-Setup.exe.
+
+NOTES
+  - The app is a single self-contained .exe. It needs .NET Framework 4.5+,
+    which every Windows 10 and 11 already has.
+  - It installs per-user (no administrator rights) into
+    %LOCALAPPDATA%\NemaPapira and starts with Windows.
+  - Settings live in the registry under HKCU\Software\NemaPapira.

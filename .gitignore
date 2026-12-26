@@ -1,0 +1,14 @@
+# build output
+*.exe
+!installer/placeholder
+NemaPapira.exe
+installer/NemaPapira.exe
+installer/default.mp3
+installer/NemaPapira-Setup.exe
+*.zip
+# os / editor junk
+Thumbs.db
+.DS_Store
+*.user
+obj/
+bin/
