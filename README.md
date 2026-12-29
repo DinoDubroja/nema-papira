@@ -1,22 +1,24 @@
-# Nema Papira
+# „Nema j\*\*\*\*\*g papira"
 
-Pisač ostane bez papira, a ti to skužiš tek za deset minuta — buljiš u ladicu kao da će se papir sam stvoriti. Ova mala aplikacija sjedi pored sata i **zaurla čim pisaču ponestane papira**. Zadani zvuk je glas koji ponosno objavi: „nema j\*\*\*\*\*g papira".
+###### — Krpa, *Metastaza*
 
-## Skini i instaliraj
+Ako ti printeru ponestane papira, pušta se zvuk — poznati citat iz *Metastaze*.
 
-### ⬇️ [NemaPapira-Setup.exe](https://github.com/DinoDubroja/nema-papira/raw/main/dist/NemaPapira-Setup.exe)
+## Skini
 
-Dupli klik i gotovo. Ne treba admin. Windows će se praviti pametan i reći da je izdavač nepoznat — klikni **More info → Run anyway**. (Nije virus, samo nemam 400 € za digitalni potpis.)
+⬇️ **[NemaPapira-Setup.exe](https://github.com/DinoDubroja/nema-papira/raw/main/dist/NemaPapira-Setup.exe)**
 
-## Što radi
+Dupli klik, bez admina. Ako Windows zacvili „unknown publisher" → **More info → Run anyway**.
 
-- Prati **sve** pisače — i USB i mrežne — i javi se čim jedan ostane bez papira.
-- Ubaci **svoj MP3 ili WAV** ako ti moj glas ide na živce. Plus glasnoća, ponavljanje dok ne staviš papir, i tihi sati da te ne budi u 3 ujutro.
-- Ušutka onaj dosadni Windowsov *pling* da ne čuješ istu stvar dvaput.
-- Ikonica pored sata, desni klik → sve postavke. Hrvatski i engleski.
+## Mogućnosti
 
-Radi na Windows 10 i 11. Skineš, instaliraš, i zaboraviš da postoji — dok jednog dana ne zaurla.
+Desni klik na ikonu pored sata:
 
----
+- **Vlastiti zvuk** — umjesto zadanog citata možeš staviti bilo koji svoj MP3 ili WAV.
+- **Glasnoća** — namjestiš koliko je zvuk glasan.
+- **Ponavljanje** — zvuk se pusti jednom, ili se ponavlja dok ne staviš papir.
+- **Tihi sati** — razdoblje u kojem app šuti (npr. noću, da te ne budi).
+- **Odabir pisača** — biraš koje pisače app prati, a koje ignorira.
+- **Jezik** — hrvatski ili engleski.
 
-MIT licenca — radi s time što hoćeš. MP3 dekoder: [NLayer](https://github.com/naudio/NLayer).
+Usput ušutka i standardni Windowsov zvuk obavijesti o ispisu, da ne čuješ dvaput. Radi na Windows 10 i 11.
