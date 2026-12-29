@@ -2,7 +2,7 @@
 
 ![Krpa u Metastazi](assets/krpa.jpg)
 
-###### Kadar: Krpa, *Metastaza*
+###### Kadar: Krpa, *Metastaze*
 
 Ako ti printeru ponestane papira, pušta se zvuk — poznati citat iz filma *Metastaze*.
 
