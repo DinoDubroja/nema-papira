@@ -1,6 +1,8 @@
 # „Nema j\*\*\*\*\*g papira"
 
-###### — Krpa, *Metastaza*
+![Krpa u Metastazi](assets/krpa.jpg)
+
+###### Kadar: Krpa, *Metastaza*
 
 Ako ti printeru ponestane papira, pušta se zvuk — poznati citat iz *Metastaze*.
 
