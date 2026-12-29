@@ -4,7 +4,7 @@
 
 ###### Kadar: Krpa, *Metastaza*
 
-Ako ti printeru ponestane papira, pušta se zvuk — poznati citat iz *Metastaze*.
+Ako ti printeru ponestane papira, pušta se zvuk — poznati citat iz filma *Metastaze*.
 
 ## Skini
 
